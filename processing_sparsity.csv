@@ -1,0 +1,14 @@
+"parameter","nondefault_fraction"
+"homogenize_K",0.728
+"h_time_h",0.723
+"CR_01",0.712
+"HR",0.11
+"HR_Temp_K",0.12
+"recrystalize_K",0.393
+"recrystalize_t_min",0.387
+"CR_02",0.042
+"annealing_K",0.246
+"an_time_h",0.246
+"wq",0.764
+"aging_K",0.45
+"ag_time_h",0.45
