@@ -67,5 +67,5 @@ Tested with R 4.3.3: randomForest 4.7-1.1, gbm 2.1.8.1, e1071 1.7-14, kernlab 0.
 * **Code:** MIT licence (see `LICENSE`).
 * **Data:** CC BY 4.0. Please cite the paper above when you use them.
 
-Contact: Jinyu Zhang, yasirsohail@xjtu.edu.cn
+Contact: Yasir Sohail, yasirsohail@xjtu.edu.cn
 
