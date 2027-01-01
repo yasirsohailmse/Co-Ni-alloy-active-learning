@@ -1,0 +1,42 @@
+﻿column,group,meaning,unit,symbol,in_final_15_features
+Al,composition,Al content,at.%,,yes
+Co,composition,Co content,at.%,,yes
+Cr,composition,Cr content,at.%,,yes
+Fe,composition,Fe content,at.%,,yes
+Ni,composition,Ni content,at.%,,yes
+Ta,composition,Ta content,at.%,,yes
+homogenize_K,processing,Homogenization temperature,K,,yes
+h_time_h,processing,Homogenization time,h,,yes
+CR_01,processing,Cold-rolling reduction,%,,yes
+HR,processing,Hot rolling applied (reduction),%,,no
+HR_Temp_K,processing,Hot-rolling temperature,K,,no
+recrystalize_K,processing,Recrystallization temperature,K,,yes
+recrystalize_t_min,processing,Recrystallization time,min,,no
+CR_02,processing,Second cold-rolling reduction,%,,no
+annealing_K,processing,Annealing temperature,K,,yes
+an_time_h,processing,Annealing time,h,,no
+wq,processing,"Water quenching (1 = yes, 0 = no)",-,,no
+aging_K,processing,Aging temperature,K,,yes
+ag_time_h,processing,Aging time,h,,yes
+delta_s,physical descriptor,Mixing entropy,,ΔSₘᵢₓ,no
+delta_r,physical descriptor,Atomic-size difference,,δ,yes
+vec,physical descriptor,Valence electron concentration,,VEC,no
+delta_en,physical descriptor,Electronegativity difference,,Δχ,no
+delta_h,physical descriptor,Mixing enthalpy,,ΔHₘᵢₓ,no
+sigma,physical descriptor,Ω parameter,,Ω,no
+Ec,physical descriptor,Cohesive energy,,Ec,yes
+G,physical descriptor,Shear modulus,,G,no
+delta_g,physical descriptor,Shear-modulus mismatch,,δG,no
+mue,physical descriptor,Lattice distortion energy,,μ,no
+anti_v,physical descriptor,Ʌ parameter,,Ʌ,no
+F,physical descriptor,Peierls-Nabarro factor,,F,no
+A,physical descriptor,Energy term in strengthening model,,A,no
+eeta,physical descriptor,modulus mismatch in strengthening model,,η,no
+d_r,physical descriptor,Local size mismatch,,D.r,no
+d_g,physical descriptor,Local modulus mismatch,,D.G,no
+wf_sixsq,physical descriptor,Work-function term (sixth power),,w,no
+e.a,physical descriptor,Electrons per atom,,e/a,no
+d_qai,physical descriptor,Local electronegativity mismatch,,D.χ,no
+ys_Mpa,target,Room-temperature tensile yield strength,MPa,,no
+uts_Mpa,other property,Ultimate tensile strength (not used in the model),MPa,,no
+El_percentage,other property,Elongation to fracture (not used in the model),%,,no
