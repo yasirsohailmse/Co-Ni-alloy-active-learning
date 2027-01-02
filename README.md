@@ -48,6 +48,8 @@ source("R/03_active_learning.R")     # ~2-3 min
 source("R/04_final_model.R")         # < 1 min
 ```
 
+Alternatively, from a terminal: `Rscript R/03_active_learning.R`.
+
 The saved final model can be reused on new compositions:
 
 ```r
@@ -55,6 +57,20 @@ source("R/00_setup.R")
 rf <- readRDS("results/rf_final_model.rds")
 predict(rf, newdata = my_alloys[, FEAT15])
 ```
+
+
+## GPA (Fig. 11)
+
+`GPA/gpa_analysis.py` reproduces the geometric phase analysis of the two planar defects in the Ta-rich phase (Fig. 11).
+It reads the original ADF-STEM image (`JEOL-ADF1_10MX_5949.dm4`). Put the image in the `GPA/` folder, then run:
+
+```
+pip install numpy scipy matplotlib ncempy
+python GPA/gpa_analysis.py GPA/JEOL-ADF1_10MX_5949.dm4
+```
+
+The analysis uses Gaussian masks (σ = 0.51 nm⁻¹) on g1 (d = 0.208 nm, perpendicular to the faults) and g2 (d = 0.208 nm), with region R between the faults as the zero-strain reference.
+It reports the phase jumps, the fault spacing and the median shear strain near each fault, and writes the strain/rotation maps and the profiles.
 
 ## Reproducibility
 
@@ -67,5 +83,4 @@ Tested with R 4.3.3: randomForest 4.7-1.1, gbm 2.1.8.1, e1071 1.7-14, kernlab 0.
 * **Code:** MIT licence (see `LICENSE`).
 * **Data:** CC BY 4.0. Please cite the paper above when you use them.
 
-Contact: Yasir Sohail, yasirsohail@xjtu.edu.cn
-
+Contact: Jinyu Zhang, jinyuzhang1002@xjtu.edu.cn
